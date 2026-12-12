@@ -41,7 +41,7 @@ asci = r"""
                            mensagens privadas  ·  criptografia de ponta a ponta  ·  v0.1
                                                       "@dudu"
 """
-print(asci)
+print(v + asci + r)
 # --- Configurações ---
 SERVER_IP = '127.0.0.1' # Altere para o IP do servidor ou endereço .onion do Tor
 PORT = 1300
