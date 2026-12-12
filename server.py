@@ -30,7 +30,7 @@ def handle_client(client_socket, addr):
                 if target in clients:
                     clients[target].send(f"{username}:{content}".encode('utf-8'))
                 else:
-                    client_socket.send(f"Erro: Usuário {target} offline".encode('utf-8'>
+                    client_socket.send(f"Erro: Usuário {target} offline".encode('utf-8'))
     except:
         pass
     finally:
