@@ -1,5 +1,9 @@
 import socket
 import threading
+import os
+
+#clear
+os.system("clear")
 
 # Configurações de conexão
 HOST = '0.0.0.0'  # Escuta em todas as interfaces
